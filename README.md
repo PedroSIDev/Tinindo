@@ -1,20 +1,99 @@
-# Sherex
+<p align="center">
+  <img src="imagens/capa.png" alt="Sherex: deixa o PC pronto para jogar e limpa o que está parado" width="100%">
+</p>
 
-Prepara o PC para jogar: preparo do PC e cores da tela por jogo, planos de energia, limpeza de arquivos parados, liberação de RAM e troca de monitor para quem divide a tela com um console.
+<p align="center">
+  <a href="https://github.com/PedroSIDev/Sherex/releases/latest/download/Sherex.msi"><img src="imagens/baixar.png" alt="Baixar o Sherex" width="260"></a>
+</p>
 
-## Instalar
+<p align="center">
+  Grátis, para Windows 10 e 11 de 64 bits. Não pede administrador e não precisa instalar mais nada.<br>
+  <a href="https://github.com/PedroSIDev/Sherex/releases/latest">O que mudou na última versão</a>
+</p>
 
-1. Baixe o **[Sherex.msi](https://github.com/PedroSIDev/Sherex/releases/latest/download/Sherex.msi)** e abra. Não pede administrador.
-2. Abra o Sherex pelo atalho da Área de Trabalho. O ícone fica perto do relógio.
+O Sherex fica perto do relógio. Ele percebe sozinho os monitores e a placa de vídeo e só mostra o que serve para o seu PC.
 
-Funciona no Windows 10 e 11 de 64 bits e não precisa de mais nada.
+## O que ele faz
 
-O Windows pode mostrar um aviso azul, porque o app não tem assinatura digital paga. Se o seu antivírus acusar alguma coisa, não libere: avise quem te passou o app.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="imagens/jogos.png" alt="Página Jogos, com a lista de jogos e os controles de cor">
+      <h3>Arruma tudo quando o jogo abre</h3>
+      <p>Você escolhe os jogos. Quando um deles abre, o Sherex muda as cores da tela, liga o desempenho máximo e fecha os programas que você marcou. Quando o jogo fecha, tudo volta ao normal.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="imagens/limpeza.png" alt="Página Limpeza, com o espaço e a saúde dos discos">
+      <h3>Mostra a saúde do seu disco</h3>
+      <p>Temperatura, vida útil, erros e quanto já gravou, com aviso quando o disco está no limite e segura seus downloads. Na mesma página você limpa temporários, caches e arquivos esquecidos, e ele só apaga o que você marcar.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="imagens/desempenho.png" alt="Página Desempenho, com o uso do PC e o botão Liberar RAM">
+      <h3>Libera RAM sem fechar nada</h3>
+      <p>Com um clique ou sozinho, de tempos em tempos. Também reúne os ajustes do Windows que ajudam nos jogos e põe perto do relógio os graus da placa de vídeo e o uso da CPU.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="imagens/inicio.png" alt="Página Início, com os monitores e os planos de energia">
+      <h3>Troca energia e monitor num clique</h3>
+      <p>Frio para esquentar menos, Ultra para jogar. E, se você divide um monitor com um console, o PC passa para a outra tela pelo botão, por <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> ou sozinho, quando o monitor permite.</p>
+    </td>
+  </tr>
+</table>
 
-## Atualizações
+## Como instalar
 
-O Sherex confere aqui uma vez por dia se saiu versão nova e avisa no painel. Nada é instalado sem o seu clique, e ele recusa arquivos que não tenham a assinatura do projeto. Dá para desligar em Ajustes.
+1. Baixe o **[Sherex.msi](https://github.com/PedroSIDev/Sherex/releases/latest/download/Sherex.msi)** e abra.
+2. Abra o Sherex pelo atalho da Área de Trabalho. O ícone fica perto do relógio, às vezes dentro da setinha `^`.
+3. Escolha seus jogos na página **Jogos**. A lista começa vazia.
 
-## Anti-cheat
+> **Apareceu um aviso azul?** O Windows pode mostrar isso porque o app não tem assinatura digital paga. Se o seu antivírus acusar alguma coisa, não libere: avise quem te passou o app.
 
-Ele não abre, lê nem altera o processo do jogo, não injeta nada e não instala driver. Mesmo assim, não tem aprovação oficial de nenhum anti-cheat. Se algum reclamar, feche o Sherex antes de jogar.
+## Perguntas comuns
+
+<details>
+<summary><b>Dá ban?</b></summary>
+<br>
+
+O Sherex não abre, lê nem altera o processo do jogo, não injeta nada e não instala driver. As cores são mudadas pelo Windows e pelo driver oficial da NVIDIA.
+
+Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ninguém pode garantir. Se algum reclamar, feche o Sherex antes de jogar. A opção **E depois se fecha**, em Jogos, faz isso sozinha: ele arruma o PC e sai uns 10 segundos depois que o jogo abre.
+
+</details>
+
+<details>
+<summary><b>Como ele se atualiza?</b></summary>
+<br>
+
+Uma vez por dia ele confere aqui se saiu versão nova e avisa no painel. Nada é instalado sem o seu clique, e ele recusa arquivos que não tenham a assinatura do projeto. Dá para desligar em Ajustes.
+
+</details>
+
+<details>
+<summary><b>Funciona sem placa NVIDIA ou com um monitor só?</b></summary>
+<br>
+
+Funciona. Brilho, contraste, gama, limpeza, RAM e energia servem para qualquer PC. Só a vibração das cores e a troca automática para o console precisam de NVIDIA, e a troca de tela precisa de dois monitores.
+
+</details>
+
+<details>
+<summary><b>Por que meu disco mostra menos informações?</b></summary>
+<br>
+
+O Windows só libera todos os números sem administrador nos SSDs NVMe. Em HDs e SSDs SATA aparecem o uso ao vivo e, quando o disco informa, a temperatura e o aviso de falha.
+
+</details>
+
+<details>
+<summary><b>Como tirar do PC?</b></summary>
+<br>
+
+Desligue **Abrir com o Windows** em Ajustes, feche o Sherex pelo botão direito no ícone e desinstale em **Configurações do Windows > Aplicativos**.
+
+</details>
+
+---
+
+<sub>Os prints usam dados de exemplo. Projeto de fã, sem ligação com a DreamWorks.</sub>
