@@ -46,7 +46,13 @@ O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do 
 
 Tudo que está acima é grátis e não pede conta. O Pro é opcional, pago uma vez só e vale em 2 PCs:
 
+<p align="center">
+  <img src="imagens/avancado.png" alt="Painel avançado do Pro, com o PC desenhado, os números ao vivo, o histórico e as horas de jogo" width="100%">
+</p>
+
 - **Cada jogo do seu jeito:** cores, energia e programas para fechar diferentes em cada um.
+- **Painel avançado:** uma janela grande com o seu PC desenhado e os números ao vivo de cada peça. Só mede enquanto está aberta.
+- **Resumo da partida:** quando o jogo fecha, mostra quanto durou, a temperatura máxima e se faltou RAM, processador ou placa de vídeo.
 - **Histórico do PC:** temperatura e uso dos últimos 30 dias, guardados só no seu PC.
 - **Limpeza toda semana:** no dia que você escolher, só com o que você marcou.
 - **Preferências na conta:** formatou ou trocou de PC, é só entrar e trazer de volta.
