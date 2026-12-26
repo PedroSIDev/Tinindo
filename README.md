@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="imagens/capa.png" alt="Sherex: deixa o PC pronto para jogar e limpa o que está parado" width="100%">
+  <img src="imagens/capa.png" alt="Tinindo: deixa seu PC tinindo" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/PedroSIDev/Sherex/releases/latest/download/Sherex.msi"><img src="imagens/baixar.png" alt="Baixar o Sherex" width="260"></a>
+  <a href="https://github.com/PedroSIDev/Tinindo/releases/latest/download/Tinindo.msi"><img src="imagens/baixar.png" alt="Baixar o Tinindo" width="260"></a>
 </p>
 
 <p align="center">
   Grátis, para Windows 10 e 11 de 64 bits. Não pede administrador e não precisa instalar mais nada.<br>
-  <a href="https://github.com/PedroSIDev/Sherex/releases/latest">O que mudou na última versão</a>
+  <a href="https://github.com/PedroSIDev/Tinindo/releases/latest">O que mudou na última versão</a>
 </p>
 
-O Sherex fica perto do relógio. Ele percebe sozinho os monitores e a placa de vídeo e só mostra o que serve para o seu PC.
+O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do relógio, percebe sozinho os monitores e a placa de vídeo e só mostra o que serve para o seu PC.
 
 ## O que ele faz
 
@@ -20,7 +20,7 @@ O Sherex fica perto do relógio. Ele percebe sozinho os monitores e a placa de v
     <td width="50%" valign="top">
       <img src="imagens/jogos.png" alt="Página Jogos, com a lista de jogos e os controles de cor">
       <h3>Arruma tudo quando o jogo abre</h3>
-      <p>Você escolhe os jogos. Quando um deles abre, o Sherex muda as cores da tela, liga o desempenho máximo e fecha os programas que você marcou. Quando o jogo fecha, tudo volta ao normal.</p>
+      <p>Você escolhe os jogos. Quando um deles abre, o Tinindo muda as cores da tela, liga o desempenho máximo e fecha os programas que você marcou. Quando o jogo fecha, tudo volta ao normal.</p>
     </td>
     <td width="50%" valign="top">
       <img src="imagens/limpeza.png" alt="Página Limpeza, com o espaço e a saúde dos discos">
@@ -44,8 +44,8 @@ O Sherex fica perto do relógio. Ele percebe sozinho os monitores e a placa de v
 
 ## Como instalar
 
-1. Baixe o **[Sherex.msi](https://github.com/PedroSIDev/Sherex/releases/latest/download/Sherex.msi)** e abra.
-2. Abra o Sherex pelo atalho da Área de Trabalho. O ícone fica perto do relógio, às vezes dentro da setinha `^`.
+1. Baixe o **[Tinindo.msi](https://github.com/PedroSIDev/Tinindo/releases/latest/download/Tinindo.msi)** e abra.
+2. Abra o Tinindo pelo atalho da Área de Trabalho. O ícone fica perto do relógio, às vezes dentro da setinha `^`.
 3. Escolha seus jogos na página **Jogos**. A lista começa vazia.
 
 > **Apareceu um aviso azul?** O Windows pode mostrar isso porque o app não tem assinatura digital paga. Se o seu antivírus acusar alguma coisa, não libere: avise quem te passou o app.
@@ -56,9 +56,9 @@ O Sherex fica perto do relógio. Ele percebe sozinho os monitores e a placa de v
 <summary><b>Dá ban?</b></summary>
 <br>
 
-O Sherex não abre, lê nem altera o processo do jogo, não injeta nada e não instala driver. As cores são mudadas pelo Windows e pelo driver oficial da NVIDIA.
+O Tinindo não abre, lê nem altera o processo do jogo, não injeta nada e não instala driver. As cores são mudadas pelo Windows e pelo driver oficial da NVIDIA.
 
-Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ninguém pode garantir. Se algum reclamar, feche o Sherex antes de jogar. A opção **E depois se fecha**, em Jogos, faz isso sozinha: ele arruma o PC e sai uns 10 segundos depois que o jogo abre.
+Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ninguém pode garantir. Se algum reclamar, feche o Tinindo antes de jogar. A opção **E depois se fecha**, em Jogos, faz isso sozinha: ele arruma o PC e sai uns 10 segundos depois que o jogo abre.
 
 </details>
 
@@ -67,6 +67,8 @@ Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ningu
 <br>
 
 Uma vez por dia ele confere aqui se saiu versão nova e avisa no painel. Nada é instalado sem o seu clique, e ele recusa arquivos que não tenham a assinatura do projeto. Dá para desligar em Ajustes.
+
+Quem usava o app com o nome antigo, Sherex, atualiza pelo mesmo botão e mantém as escolhas.
 
 </details>
 
@@ -90,10 +92,10 @@ O Windows só libera todos os números sem administrador nos SSDs NVMe. Em HDs e
 <summary><b>Como tirar do PC?</b></summary>
 <br>
 
-Desligue **Abrir com o Windows** em Ajustes, feche o Sherex pelo botão direito no ícone e desinstale em **Configurações do Windows > Aplicativos**.
+Desligue **Abrir com o Windows** em Ajustes, feche o Tinindo pelo botão direito no ícone e desinstale em **Configurações do Windows > Aplicativos**.
 
 </details>
 
 ---
 
-<sub>Os prints usam dados de exemplo. Projeto de fã, sem ligação com a DreamWorks.</sub>
+<sub>Os prints usam dados de exemplo.</sub>
