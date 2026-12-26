@@ -51,7 +51,7 @@ Tudo que está acima é grátis e não pede conta. O Pro é opcional, pago uma v
 </p>
 
 - **Cada jogo do seu jeito:** cores, energia e programas para fechar diferentes em cada um.
-- **Painel avançado:** uma janela grande com o seu PC desenhado e os números ao vivo de cada peça. Só mede enquanto está aberta.
+- **Painel avançado:** uma janela grande com o seu PC desenhado e os números ao vivo de cada peça, com todos os discos. Dali mesmo você libera RAM, fecha programas pesados, troca a energia, limpa o disco ou faz tudo no botão Otimizar.
 - **Resumo da partida:** quando o jogo fecha, mostra quanto durou, a temperatura máxima e se faltou RAM, processador ou placa de vídeo.
 - **Histórico do PC:** temperatura e uso dos últimos 30 dias, guardados só no seu PC.
 - **Limpeza toda semana:** no dia que você escolher, só com o que você marcou.
