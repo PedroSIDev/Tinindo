@@ -30,9 +30,9 @@ O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="imagens/desempenho.png" alt="Página Desempenho, com o uso do PC e o botão Liberar RAM">
-      <h3>Libera RAM sem fechar nada</h3>
-      <p>Com um clique ou sozinho, de tempos em tempos. Também reúne os ajustes do Windows que ajudam nos jogos e põe perto do relógio os graus da placa de vídeo e o uso da CPU.</p>
+      <img src="imagens/desempenho.png" alt="Página Desempenho, com o uso do PC e o check-up">
+      <h3>Acha o que segura seu PC</h3>
+      <p>O check-up vê se o monitor está abaixo dos Hz que aceita, se o cabo está na placa-mãe, se a RAM está lenta e mais, e mostra como resolver. A página também libera RAM sem fechar nada, reúne os ajustes do Windows que ajudam nos jogos e põe perto do relógio os graus da placa de vídeo e o uso da CPU.</p>
     </td>
     <td width="50%" valign="top">
       <img src="imagens/inicio.png" alt="Página Início, com os monitores e os planos de energia">
