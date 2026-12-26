@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Grátis, para Windows 10 e 11 de 64 bits. Não pede administrador e não precisa instalar mais nada.<br>
+  Grátis, com um Pro opcional, para Windows 10 e 11 de 64 bits. Não pede administrador e não precisa instalar mais nada.<br>
   <a href="https://github.com/PedroSIDev/Tinindo/releases/latest">O que mudou na última versão</a>
 </p>
 
@@ -41,6 +41,17 @@ O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do 
     </td>
   </tr>
 </table>
+
+## Tinindo Pro
+
+Tudo que está acima é grátis e não pede conta. O Pro é opcional, pago uma vez só e vale em 2 PCs:
+
+- **Cada jogo do seu jeito:** cores, energia e programas para fechar diferentes em cada um.
+- **Histórico do PC:** temperatura e uso dos últimos 30 dias, guardados só no seu PC.
+- **Limpeza toda semana:** no dia que você escolher, só com o que você marcou.
+- **Preferências na conta:** formatou ou trocou de PC, é só entrar e trazer de volta.
+
+Para ter, abra **Ajustes > Conta e Pro**. O preço aparece ali antes de você pagar, e o pagamento é feito no Mercado Pago.
 
 ## Como instalar
 
@@ -85,6 +96,16 @@ Funciona. Brilho, contraste, gama, limpeza, RAM e energia servem para qualquer P
 <br>
 
 O Windows só libera todos os números sem administrador nos SSDs NVMe. Em HDs e SSDs SATA aparecem o uso ao vivo e, quando o disco informa, a temperatura e o aviso de falha.
+
+</details>
+
+<details>
+<summary><b>O que fica guardado se eu criar uma conta?</b></summary>
+<br>
+
+O e-mail, o nome dos seus PCs e se você tem o Pro. Quem compra tem o e-mail enviado ao Mercado Pago, e o Tinindo nunca vê seu cartão nem seu banco. Se você ligar a opção de guardar as preferências, vão junto suas escolhas, os jogos da lista e as pastas dos programas marcados para fechar.
+
+Dá para apagar a conta em **Ajustes > Conta e Pro > Sair ou apagar a conta**. Se você comprou, sobra só o registro da compra, sem seu e-mail. Quem não cria conta não envia nada disso.
 
 </details>
 
