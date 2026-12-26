@@ -32,7 +32,7 @@ O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do 
     <td width="50%" valign="top">
       <img src="imagens/desempenho.png" alt="Página Desempenho, com o uso do PC e o check-up">
       <h3>Acha o que segura seu PC</h3>
-      <p>O check-up vê se o monitor está abaixo dos Hz que aceita, se o cabo está na placa-mãe, se a RAM está lenta e mais, e mostra como resolver. A página também libera RAM sem fechar nada, reúne os ajustes do Windows que ajudam nos jogos e põe perto do relógio os graus da placa de vídeo e o uso da CPU.</p>
+      <p>O check-up vê se o monitor está abaixo dos Hz que aceita, se o cabo está na placa-mãe, se a RAM está lenta e mais, e mostra como resolver. A página também libera RAM sem fechar nada, reúne os ajustes do Windows que ajudam nos jogos e põe perto do relógio os graus da placa de vídeo e o uso da CPU, ou os graus dela em placas-mãe Gigabyte.</p>
     </td>
     <td width="50%" valign="top">
       <img src="imagens/inicio.png" alt="Página Início, com os monitores e os planos de energia">
@@ -76,6 +76,16 @@ Para ter, abra **Ajustes > Conta e Pro**. O preço aparece ali antes de você pa
 O Tinindo não abre, lê nem altera o processo do jogo, não injeta nada e não instala driver. As cores são mudadas pelo Windows e pelo driver oficial da NVIDIA.
 
 Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ninguém pode garantir. Se algum reclamar, feche o Tinindo antes de jogar. A opção **E depois se fecha**, em Jogos, faz isso sozinha: ele arruma o PC e sai uns 10 segundos depois que o jogo abre.
+
+</details>
+
+<details>
+<summary><b>Como ele lê a temperatura da CPU sem driver?</b></summary>
+<br>
+
+Muitas placas-mãe Gigabyte já informam a temperatura ao Windows, e o Tinindo pergunta por esse caminho, usando só o que vem no sistema. Como o Windows exige administrador para isso, a leitura fica num serviço pequeno, instalado apenas se você ligar a opção em **Desempenho**. Ele só lê esse número, não aceita comandos, fecha sozinho quando ninguém está olhando e fica parado com jogo aberto.
+
+Antes de mostrar os graus, o Tinindo confere se o sensor esquenta quando a CPU trabalha. Em outras placas-mãe, ele continua mostrando o uso em %.
 
 </details>
 
