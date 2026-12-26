@@ -66,7 +66,7 @@ Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ningu
 <summary><b>Como ele se atualiza?</b></summary>
 <br>
 
-Uma vez por dia ele confere aqui se saiu versão nova e avisa no painel. Nada é instalado sem o seu clique, e ele recusa arquivos que não tenham a assinatura do projeto. Dá para desligar em Ajustes.
+De hora em hora, fora de jogo, ele confere aqui se saiu versão nova e avisa no painel. Nada é instalado sem o seu clique, e ele recusa arquivos que não tenham a assinatura do projeto. Dá para desligar em Ajustes.
 
 Quem usava o app com o nome antigo, Sherex, atualiza pelo mesmo botão e mantém as escolhas.
 
