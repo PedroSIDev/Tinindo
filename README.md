@@ -42,6 +42,10 @@ O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do 
   </tr>
 </table>
 
+## FPS na tela, grátis
+
+Um mostrador do Tinindo com o FPS e, se você quiser, 1% low, temperaturas, RAM e hora. Ele aparece por cima do jogo ou no outro monitor, e você escolhe o tamanho, a cor, o canto e se tem fundo. Liga em **Jogos > FPS na tela**, e o jogo precisa estar na sua lista e em **Tela cheia em janela**.
+
 ## Tinindo Pro
 
 Tudo que está acima é grátis e não pede conta. O Pro é opcional, pago uma vez só e vale em 2 PCs:
@@ -75,6 +79,8 @@ Para ter, abra **Ajustes > Conta e Pro**. O preço aparece ali antes de você pa
 
 O Tinindo não abre, lê nem altera o processo do jogo, não injeta nada e não instala driver. As cores são mudadas pelo Windows e pelo driver oficial da NVIDIA.
 
+O FPS é contado pelos avisos que o próprio Windows dá a cada quadro, e o mostrador é uma janela comum do Tinindo por cima da tela. Com FACEIT, Vanguard ou ESEA abertos junto com o jogo, o FPS e a temperatura da CPU param sozinhos. Para não ter nada por cima do jogo, use a opção **Na outra tela**.
+
 Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ninguém pode garantir. Se algum reclamar, feche o Tinindo antes de jogar. A opção **E depois se fecha**, em Jogos, faz isso sozinha: ele arruma o PC e sai uns 10 segundos depois que o jogo abre.
 
 </details>
@@ -83,7 +89,7 @@ Mesmo assim, ele não tem aprovação oficial de nenhum anti-cheat, então ningu
 <summary><b>Como ele lê a temperatura da CPU sem driver?</b></summary>
 <br>
 
-Muitas placas-mãe Gigabyte já informam a temperatura ao Windows, e o Tinindo pergunta por esse caminho, usando só o que vem no sistema. Como o Windows exige administrador para isso, a leitura fica num serviço pequeno, instalado apenas se você ligar a opção em **Desempenho**. Ele só lê esse número, não aceita comandos, fecha sozinho quando ninguém está olhando e fica parado com jogo aberto.
+Muitas placas-mãe Gigabyte já informam a temperatura ao Windows, e o Tinindo pergunta por esse caminho, usando só o que vem no sistema. Como o Windows exige administrador para isso, a leitura fica num serviço pequeno, instalado apenas se você ligar a opção em **Desempenho**. É o mesmo serviço que conta o FPS. Ele só responde esses números, não aceita comandos e fecha sozinho quando ninguém está olhando.
 
 Antes de mostrar os graus, o Tinindo confere se o sensor esquenta quando a CPU trabalha. Em outras placas-mãe, ele continua mostrando o uso em %.
 
