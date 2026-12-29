@@ -20,7 +20,7 @@ O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do 
     <td width="50%" valign="top">
       <img src="imagens/jogos.png" alt="Página Jogos, com a lista de jogos e os controles de cor">
       <h3>Arruma tudo quando o jogo abre</h3>
-      <p>Você escolhe os jogos. Quando um deles abre, o Tinindo muda as cores da tela, liga o desempenho máximo e fecha os programas que você marcou. Quando o jogo fecha, tudo volta ao normal.</p>
+      <p>Você escolhe os jogos. Quando um deles abre, o Tinindo liga o desempenho máximo e fecha os programas que você marcou. Quando o jogo fecha, tudo volta ao normal. Ali você também regula as cores do PC inteiro: vibração, brilho, contraste e gama.</p>
     </td>
     <td width="50%" valign="top">
       <img src="imagens/limpeza.png" alt="Página Limpeza, com o espaço e a saúde dos discos">
@@ -44,7 +44,7 @@ O Tinindo prepara o PC para jogar e limpa o que está parado. Ele fica perto do 
 
 ## FPS na tela, grátis
 
-Um mostrador do Tinindo com o FPS e, se você quiser, 1% low, temperaturas, RAM e hora. Ele aparece por cima do jogo ou no outro monitor, e você escolhe o tamanho, a cor, o canto e se tem fundo. Liga em **Jogos > FPS na tela**, e o jogo precisa estar na sua lista e em **Tela cheia em janela**.
+Um mostrador do Tinindo com o FPS e, se você quiser, 1% low, uso e temperatura da placa de vídeo e da CPU, RAM e hora. Ele aparece por cima do jogo ou no outro monitor, e você escolhe o tamanho, a cor, o canto e se tem fundo. Liga em **Jogos > FPS na tela**, e o jogo precisa estar na sua lista e em **Tela cheia em janela**. Se ele estiver em **Tela cheia**, o FPS vai sozinho para o outro monitor.
 
 ## Tinindo Pro
 
@@ -65,8 +65,8 @@ Para ter, abra **Ajustes > Conta e Pro**. O preço aparece ali antes de você pa
 
 ## Como instalar
 
-1. Baixe o **[Tinindo.msi](https://github.com/PedroSIDev/Tinindo/releases/latest/download/Tinindo.msi)** e abra.
-2. Abra o Tinindo pelo atalho da Área de Trabalho. O ícone fica perto do relógio, às vezes dentro da setinha `^`.
+1. Baixe o **[Tinindo.msi](https://github.com/PedroSIDev/Tinindo/releases/latest/download/Tinindo.msi)** e abra. Se já usa o Tinindo, feche ele antes (botão direito no ícone > **Sair**): assim leva segundos.
+2. A janela do instalador fecha sozinha e o Tinindo abre em seguida. O ícone fica perto do relógio, às vezes dentro da setinha `^`.
 3. Escolha seus jogos na página **Jogos**. A lista começa vazia.
 
 > **Apareceu um aviso azul?** O Windows pode mostrar isso porque o app não tem assinatura digital paga. Se o seu antivírus acusar alguma coisa, não libere: avise quem te passou o app.
